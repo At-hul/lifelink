@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --yes --base-color slate)",
+      "Bash(npx shadcn@latest init --yes)",
+      "Bash(npx shadcn@latest init)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(npm list *)",
+      "Read(//c/Users/DELL/AppData/Roaming/npm/node_modules/**)",
+      "Bash(node -e \"require.resolve\\('next'\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('next'\\)\\)\")",
+      "Bash(npm config *)",
+      "Bash(npm pack *)",
+      "Bash(node -e \"console.log\\(require.resolve\\('tailwindcss'\\)\\)\")",
+      "Bash(python -c \"import sys, json; d=json.load\\(sys.stdin\\); print\\([k for k in d.get\\('packages',{}\\).keys\\(\\) if 'tailwind' in k]\\)\")",
+      "Bash(python -c \"import sys, json; d=json.load\\(sys.stdin\\); p=d.get\\('packages',{}\\); t=p.get\\('node_modules/tailwindcss',{}\\); print\\(json.dumps\\({'version':t.get\\('version'\\),'resolved':t.get\\('resolved',''\\)[:50],'path':t.get\\('path',''\\)},'indent',2\\)[:200]\\)\")"
+    ]
+  }
+}

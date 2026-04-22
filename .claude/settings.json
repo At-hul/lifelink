@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm root *)",
+      "Bash(node -e \"require.resolve\\('tailwindcss'\\)\")"
+    ]
+  }
+}
